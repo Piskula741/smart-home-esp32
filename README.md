@@ -54,6 +54,7 @@ The **Arduino UNO** is dedicated to reading the two optocouplers and decoding th
 | `DualChannel_Direction.ino` | Firmware for the **Arduino UNO R3** — reads the two optocouplers and determines the direction of movement, then signals the ESP32. |
 | `pitches.h` | Note-frequency definitions used for the buzzer melodies; included by `SmartHome.ino`. |
 | `SmartHome.pdf` | Full project report — working principle, app screenshots, KiCad schematic, and photos of the assembled circuit. |
+| `Mobile App/` | The MIT App Inventor application — contains the editable `.aia` source and the installable `.apk` build. |
 
 ---
 
@@ -102,6 +103,15 @@ The ESP32 subscribes to `esp32/input` (control) and `esp32/ota` (updates), and p
 ## Documentation
 
 The full project report — working principle, application screenshots, KiCad schematic, and photos of the assembled circuit — is available in [`SmartHome.pdf`](SmartHome.pdf).
+
+---
+
+## Mobile app
+
+The control app was built with **MIT App Inventor** and communicates with the ESP32 over MQTT. Both files are in the `Mobile App/` folder:
+
+- **`.aia`** — the editable project source. Open it in App Inventor via **Projects → Import project (.aia)** to view or modify the blocks and interface.
+- **`.apk`** — the installable Android build, for running the app directly on a phone.
 
 ---
 
